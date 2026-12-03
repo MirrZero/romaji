@@ -30,21 +30,21 @@
 
 > ローマ字で打つと日本語に変わって、今使っているアプリの入力欄にそのまま入力されます。
 
-画像の中の説明と、プログラムの画面表示は韓国語です。
+プログラムの画面表示（ボタンやメニュー）は韓国語です。
 
-<p align="center"><img src="img/use-1.gif" width="620" alt="1. F2を押すと日本語入力がオンになります"></p>
+<p align="center"><img src="img/ja-use-1.gif" width="620" alt="1. F2を押すと日本語入力がオンになります"></p>
 
-<p align="center"><img src="img/use-2.gif" width="620" alt="2. ローマ字で打つと、入力欄にひらがながそのまま入ります"></p>
+<p align="center"><img src="img/ja-use-2.gif" width="620" alt="2. ローマ字で打つと、入力欄にひらがながそのまま入ります"></p>
 
-<p align="center"><img src="img/use-3.gif" width="620" alt="3. Spaceを押すと最初の文節が漢字に変わり、候補ウィンドウが出ます"></p>
+<p align="center"><img src="img/ja-use-3.gif" width="620" alt="3. Spaceを押すと最初の文節が漢字に変わり、候補ウィンドウが出ます"></p>
 
-<p align="center"><img src="img/use-4.gif" width="620" alt="4. もう一度Spaceを押すと、次の候補に移ります"></p>
+<p align="center"><img src="img/ja-use-4.gif" width="620" alt="4. もう一度Spaceを押すと、次の候補に移ります"></p>
 
-<p align="center"><img src="img/use-5.gif" width="620" alt="5. Enterを押すたびに、文節が一つずつ確定します"></p>
+<p align="center"><img src="img/ja-use-5.gif" width="620" alt="5. Enterを押すたびに、文節が一つずつ確定します"></p>
 
-<p align="center"><img src="img/menu.gif" width="620" alt="6. 状態ボタンを右クリックするとメニューが出ます"></p>
+<p align="center"><img src="img/ja-menu.gif" width="620" alt="6. 状態ボタンを右クリックするとメニューが出ます"></p>
 
-<p align="center"><img src="img/anatomy.gif" width="760" alt="7. 変換中の画面はこうなっています"></p>
+<p align="center"><img src="img/ja-anatomy.gif" width="760" alt="7. 変換中の画面はこうなっています"></p>
 
 ## ダウンロード
 
@@ -77,7 +77,7 @@
 
 4行目も似たような話です。最後まで打たなくても、続きを予測した候補が、候補ウィンドウの4番目と5番目に一緒に出ます。[^3]
 
-<p align="center"><img src="img/predict.gif" width="560" alt="最後まで打たなくても、長音を抜かしても、4番目に候補が出ます"></p>
+<p align="center"><img src="img/ja-predict.gif" width="560" alt="最後まで打たなくても、長音を抜かしても、4番目に候補が出ます"></p>
 
 ## ほかにできること
 
