@@ -55,7 +55,7 @@
 > なので、管理者として実行されたアプリや一部のゲームでは動かないことがあります。  
 > 漢字変換もGoogleのサーバーに問い合わせているので、インターネット接続が必要です。
 
-そのかわり、インストールは不要で、[.exeファイル1つ](https://github.com/MirrZero/romaji/releases/latest/download/romaji.exe)をダウンロードして実行するだけです。
+そのかわり、インストールは不要で、[.exeファイル1つ](https://github.com/Mirrppy/romaji/releases/latest/download/romaji.exe)をダウンロードして実行するだけです。
 
 > [!WARNING]
 > 「WindowsによってPCが保護されました」と出たら、`詳細情報` → `実行` を押してください。[^2]
@@ -102,7 +102,7 @@
 
 同梱のフォントと辞書のライセンスは[licenses](licenses)フォルダにあります。
 
-© 2026 MirrZero
+© 2026 Mirrppy
 
 [^1]: 再起動するたびに設定がすべて元に戻る、ネットカフェのような環境だったんです。
 [^2]: 証明書を買っていない個人のプログラムなので出る画面です。

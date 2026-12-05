@@ -53,7 +53,7 @@
 > 그래서 관리자 권한으로 실행된 프로그램이나 일부 게임에서는 작동하지 않을 수 있습니다.  
 > 한자 변환도 구글 서버에 물어보는 것이라 인터넷이 있어야 합니다.
 
-대신, 패키지 프로그램을 설치할 필요 없이 [.exe 하나](https://github.com/MirrZero/romaji/releases/latest/download/romaji.exe)를 받아서 실행하면 끝입니다.
+대신, 패키지 프로그램을 설치할 필요 없이 [.exe 하나](https://github.com/Mirrppy/romaji/releases/latest/download/romaji.exe)를 받아서 실행하면 끝입니다.
 
 > [!WARNING]
 > "Windows의 PC 보호" 창이 뜨면 `추가 정보` → `실행`을 누르세요.[^2]
@@ -100,7 +100,7 @@
 
 들어 있는 글꼴과 사전의 사용 조건은 [licenses](licenses) 폴더에 있습니다.
 
-© 2026 MirrZero
+© 2026 Mirrppy
 
 [^1]: 재부팅할 때마다 모든 설정이 초기화되는, PC방 같은 환경이었거든요.
 [^2]: 인증서를 안 산 개인 프로그램이라 뜨는 창입니다.
